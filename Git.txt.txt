@@ -12,19 +12,6 @@ for globally
 git config user . name --global "Roshan Bohara"
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 source/Version control
 
    - change- what, who , when
@@ -36,7 +23,13 @@ source/Version control
 	-git init-WE initialized a folder as git respository
 	-git config- Who part
 		-git config user, email
-k		-git config user, name
+		-git config user, name
+
+
+-Class work
+	-Add files  fwu.txt, fwu.png to the repo
+	-commit both files individually
+
 
 -GitHub 
 -Web basics
